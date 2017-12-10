@@ -18,3 +18,7 @@ Seoses eriväljadega tekkis meil üks probleem. Nimelt hakkasid eriväljad autom
  						`$archive_title = get_the_archive_title();`
  						`$archive_title = explode(":", $archive_title);`
  						`echo '<h2>' . esc_html( $archive_title[1] ) . '</h2>'; `
+
+Ekraanitõmmis ühest Post Type kategooria all olevast postitusest, milles on määratud eriväljana kestvus:
+
+![](http://puddlejumper.me/wp-content/uploads/2017/12/CPT4.png)
