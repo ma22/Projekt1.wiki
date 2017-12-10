@@ -2,33 +2,33 @@
 
 2.[[Näidissisu piisavas mahus]]
 
-[[Post Type]]
+3.[[Post Type]]
 
-[[Kommentaarid; DISQUS]]
+4.[[Kommentaarid; DISQUS]]
 
-[[Kontaktivorm]]
+5.[[Kontaktivorm]]
 
-[[Google Analytics]]
+6.[[Google Analytics]]
 
-[[Küljemenüü]]
+7.[[Küljemenüü]]
 
-[[Galerii]]
+8.[[Galerii]]
 
-[[404]]
+9.[[404]]
 
-[[Otsing]]
+10.[[Otsing]]
 
-[[RSS]]
+11.[[RSS]]
 
-[[XML Sitemap]]
+12.[[XML Sitemap]]
 
-[[Mobiilseadme vaade]]
+13.[[Mobiilseadme vaade]]
 
-[[Varundamine väljaspool serverit]]
+14.[[Varundamine väljaspool serverit]]
 
-[[Favicon]]
+15.[[Favicon]]
 
-[[A B testimine: heatmap]]
+16.[[A B testimine: heatmap]]
 
-[[Sotsiaalvõrgustiku voog]]
+17.[[Sotsiaalvõrgustiku voog]]
 
