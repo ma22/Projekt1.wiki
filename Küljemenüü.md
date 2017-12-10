@@ -10,5 +10,10 @@ Selle lehe puhul on näha, et küljemenüü võiks asuda "page-sidebar" sektsioo
 
 ![](http://puddlejumper.me/wp-content/uploads/2017/12/sidebar3.png)
 
+Tekkis ka üks probleem seoses ühe veebilehe osaga. Nimelt üks veebilehe osa ei tahtnud võtta meie sisestatud küljemenüüd ning näitas hoopis arhiivi menüüd. Selle probleemi lahendamiseks läks küllaltki kaua aega, kuid lahendus ise oli lihtne. Sisuliselt on widgets'ite all võimalik ka arhiivi- ning kategooriastaatusega lehtedele määrata enda loodud küljemenüüsi. 
+
+![](http://puddlejumper.me/wp-content/uploads/2017/12/sidebar4.png)
+
+NB! Igale uuele postitusele ja lehele peab eraldi manuaalselt küljemenüü juurde lisama. 
 
 
