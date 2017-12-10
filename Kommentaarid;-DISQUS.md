@@ -9,8 +9,8 @@ See hõlmas uue plugina lisamist, mis kandis "Disqus" nime. Peale plugina paigal
 
 Disqusi lisamine tõi kaasa veidrad metaandmed postitustele, millest tahtsime lahti saada. Selleks avasime "content-single.php" ning arvasime postitustest välja metaandmed, välja arvatud siis filmide ja muusika puhul 'kestvus'.
 
-//the_meta();
-if(get_post_custom_values( 'kestvus' )[0]){
-echo("Kestvus: ".get_post_custom_values( 'kestvus' )[0]);
+`//the_meta();`
+`if(get_post_custom_values( 'kestvus' )[0]){`
+`echo("Kestvus: ".get_post_custom_values( 'kestvus' )[0]);`
 
 
