@@ -1,6 +1,6 @@
-[[Turvalisus (HTTPS & Wordfence)]]
+1.[[Turvalisus (HTTPS & Wordfence)]]
 
-[[Näidissisu piisavas mahus]]
+2.[[Näidissisu piisavas mahus]]
 
 [[Post Type]]
 
