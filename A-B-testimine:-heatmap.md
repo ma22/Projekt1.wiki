@@ -14,3 +14,6 @@ Kood:
     `})(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');`
 `</script>`
 
+Kood lisatud, on võimalik Hotjar keskkonnas jälgida kasutajate liikumist:
+
+![](http://puddlejumper.me/wp-content/uploads/2017/12/heatermap.png)
