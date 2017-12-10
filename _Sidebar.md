@@ -1,4 +1,4 @@
-1.[[Turvalisus (HTTPS & Wordfence)]]
+1.[[Turvalisus (HTTPS ja Wordfence)]]
 
 2.[[Näidissisu piisavas mahus]]
 
