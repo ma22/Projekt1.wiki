@@ -12,9 +12,9 @@ Samuti lõime ühe taksonoomia, nimega "Arvustused", kuhu alla me lisasime "Muus
 
 Seoses eriväljadega tekkis meil üks probleem. Nimelt hakkasid eriväljad automaatselt ilmuma ka blogipostitustele. Selle probleemi lahendamiseks kasutasime mallis sisseehitatud redaktorit, milles lisasime "blog-bottom-header"'i alla 
 
-> if ( ! empty( $custom_blog_archive_title ) && is_home() ) {
-> 						echo '<h2>' . esc_html( $custom_blog_archive_title ) . '</h2>';
-> 					} else {
-> 						$archive_title = get_the_archive_title();
-> 						$archive_title = explode(":", $archive_title);
-> 						echo '<h2>' . esc_html( $archive_title[1] ) . '</h2>'; 
+` if ( ! empty( $custom_blog_archive_title ) && is_home() ) {`
+ 						`echo '<h2>' . esc_html( $custom_blog_archive_title ) . '</h2>';`
+ 					`} else {`
+ 						`$archive_title = get_the_archive_title();`
+ 						`$archive_title = explode(":", $archive_title);`
+ 						`echo '<h2>' . esc_html( $archive_title[1] ) . '</h2>'; `
