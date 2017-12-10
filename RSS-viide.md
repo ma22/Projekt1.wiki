@@ -1,4 +1,4 @@
-Oma veebilehe RSS viite saime kätte sisestades oma veebilehe domeeninime, millele järgnes /rss ehk puddlejumper.me/rss.
+Oma veebilehe RSS voo saime kätte sisestades oma veebilehe domeeninime, millele järgnes /rss ehk puddlejumper.me/rss.
 Viitasime sellele oma jaluses "Follow Us" kategooria all, lisades koodi, mis sai lisatud eelnevate kogemuste põhjal (uurides teisi embed koode). 
 
 `<a href="http://puddlejumper.me/feed/">`
