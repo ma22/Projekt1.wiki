@@ -1,4 +1,4 @@
-A-b testimise jaoks otsustasime kasutada heatmap'i, mis näitab kasutajate liikumist meie veebilehel. Selleks lõime konto veebisaidil hotjar.com, kus installeerimis juhiseid järgides saime kätte ühe koodi, mille pidime oma sisseehitatud redaktorisse header.php alla lisama.
+A-b testimise jaoks otsustasime kasutada heatmap'i, mis näitab kasutajate liikumist meie veebilehel. Selleks lõime konto veebisaidil hotjar.com, kus juhiseid järgides saime kätte ühe koodi, mille pidime oma sisseehitatud redaktorisse header.php alla lisama.
 
 Kood:
 
