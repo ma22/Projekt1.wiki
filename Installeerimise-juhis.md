@@ -1,1 +1,3 @@
-Sisuhaldussüsteemina kasutasime WordPress'i, veebimajutuse soetasime DigitalOcean'ist. Domeeninime valik toimus läbi Namecheap keskkonna. Kujundusmalliks on kasutatud Illdy-nimelist tasuta malli (https://colorlib.com/wp/themes/illdy/). Kujundusmalli kasutamine on tehtud lihtsaks ning iga algaja saab seda efektiivselt kasutada. 
+Sisuhaldussüsteemina kasutasime WordPress'i, veebimajutuse soetasime DigitalOcean'ist. Domeeninime valik toimus läbi NameCheap keskkonna, mida pakuti GitHub Student Pack'is. Kujundusmalliks on kasutatud Illdy-nimelist tasuta malli (https://colorlib.com/wp/themes/illdy/). Kujundusmalli kasutamine on tehtud lihtsaks ning iga algaja saab seda efektiivselt kasutada. 
+
+Link lehele: https://puddlejumper.me/
