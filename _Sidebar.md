@@ -32,3 +32,4 @@
 
 17.[[Sotsiaalvõrgustiku voog]]
 
+18.[[Installeerimise juhis]]
